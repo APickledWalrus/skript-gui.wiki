@@ -1,6 +1,6 @@
 The easiest way to create a GUI is using the `virtual inventory` expression, which allows creating an inventory of any type with any name.
 
-## Creating a Virtual Inventory
+# Creating a Virtual Inventory
 
 skript-gui provides a simple expression for creating inventories of any type:
 ```applescript
@@ -21,7 +21,7 @@ a virtual chest inventory named "<rainbow>My Awesome GUI" with 3 rows
 > For example, a `virtual furnace inventory` cannot actually be used to smelt items. \
 > If you need to create a GUI using a *real*, working inventory, see the [experimental menu type GUI]().
 
-## Creating a GUI
+# Creating a GUI
 
 You can create a GUI using any kind of inventory, which is why the `virtual inventory` expression explained above is provided. The syntax for creating a GUI is:
 ```
@@ -38,7 +38,7 @@ Now, we can combine this syntax with the `virtual inventory` expression from abo
 create a gui with a virtual chest inventory named "<rainbow>My Awesome GUI" with 3 rows
 ```
 
-### Using a Created GUI
+## Using a Created GUI
 
 When that statement runs, the GUI will be created and ready to use. It can be accessed using the `last created gui` expression:
 ```applescript
@@ -46,7 +46,7 @@ When that statement runs, the GUI will be created and ready to use. It can be ac
 ```
 As the name implies, it returns the last gui created (in that trigger) using a `create a gui` statement.
 
-## Opening a GUI
+# Opening a GUI
 
 Opening a GUI is simple: there's no special syntax. You can open a GUI using Skript's regular '[open inventory](https://docs.skriptlang.org/docs.html?search=#EffOpenInventory)' effect. Again, we can access the created gui using the `last created gui` expression. So, our full trigger looks like this:
 ```applescript
