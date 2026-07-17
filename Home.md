@@ -14,7 +14,7 @@ If you're new to skript-gui, I recommend following the ordering below, which gui
 
 1. [Creating a GUI](https://github.com/APickledWalrus/skript-gui/wiki/Creating-a-GUI)
 2. [Adding GUI Functionality](https://github.com/APickledWalrus/skript-gui/wiki/Adding-GUI-Functionality)
-3. [GUI Properties]()
-4. [GUI Events]()
+3. [GUI Properties](https://github.com/APickledWalrus/skript-gui/wiki/GUI-Properties)
+4. [GUI Events](https://github.com/APickledWalrus/skript-gui/wiki/GUI-Events)
 
 
