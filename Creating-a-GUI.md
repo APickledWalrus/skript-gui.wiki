@@ -24,7 +24,7 @@ a virtual chest inventory named "<rainbow>My Awesome GUI" with 3 rows
 # Creating a GUI
 
 You can create a GUI using any kind of inventory, which is why the `virtual inventory` expression explained above is provided. The syntax for creating a GUI is:
-```
+```applescript
 create [a] [new] gui [[with id[entifier]] %-string%] with [a] %inventory% [(and|with) ([re]mov[e]able|stealable) items] [(and|with) (layout|shape) %-strings%]
 ```
 
