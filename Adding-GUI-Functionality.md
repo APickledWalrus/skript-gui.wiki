@@ -57,3 +57,16 @@ https://github.com/user-attachments/assets/e1494804-7ec6-4aaf-80c4-686acbd848ce
 > [!TIP]
 > Wondering what else you can listen for in a GUI? \
 > [Click here]() to view the other GUI events that can be used!
+
+# Full Code
+
+Now, our full code looks something like this:
+```applescript
+create a gui with a virtual chest inventory named "<rainbow>My Awesome GUI" with 3 rows:
+	make the next gui slot with a diamond named "<blue>Try and steal me!"
+	format the next gui slot with a cherry button named "<pink>Press me!":
+		give the player a diamond
+	format the next gui slot with a potion of invisibility named "<purple>Magician's Potion":
+		unformat all gui slots
+	open the last created gui for the player
+```
