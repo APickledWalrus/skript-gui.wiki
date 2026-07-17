@@ -54,9 +54,14 @@ For example, we could edit the GUI to invert the shape when the treasure is clic
 ```applescript
 create a gui with virtual chest inventory with 3 rows named "Layout GUI" and layout "xxxxxxxxx", "x-------x", and "xxxxxxxxx":
 	make gui slot "x" with gold ingot named "<gold>Treasure":
-		set the gui's layout to "---------", "-xxxxxxx-", and "---------"
-	open last gui to player
+		if the gui's layout starts with "x":
+			set the gui's layout to "---------", "-xxxxxxx-", and "---------"
+		else:
+			set the gui's layout to "xxxxxxxxx", "x-------x", and "xxxxxxxxx"
+open last gui to player
 ```
+
+https://github.com/user-attachments/assets/335d3abf-42ae-4925-9c57-1376ce8d4168
 
 # Lock Status (Stealable Items)
 
