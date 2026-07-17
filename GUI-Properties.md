@@ -21,8 +21,42 @@ the size of the gui
 
 # Layout
 
-> [!Caution]
-> Coming Soon
+skript-gui supports defining custom layouts for your GUI that makes defining many slots at once a breeze.
+The layout of a GUI can be specified during its creation:
+```applescript
+create a gui with virtual chest inventory with 3 rows named "Layout GUI" and layout "xxxxxxxxx", "x-------x", and "xxxxxxxxx"
+```
+
+The important part of the syntax here is `and layout`, with the full pattern being: `[(and|with) (layout|shape) %-texts%]`. This goes at the end of the `create a gui` statement.
+
+The layout of a GUI is comprised of texts, where each text represents a row in the inventory, and each character in the text represents a slot. By assigning the same character to multiple slots, those slots will share the same items and behavior when formatted.
+
+So, we can format a specific part of the layout by specifying its identifying character as the slot:
+```applescript
+create a gui with virtual chest inventory with 3 rows named "Layout GUI" and layout "xxxxxxxxx", "x-------x", and "xxxxxxxxx":
+	make gui slot "x" with gold ingot named "<gold>Treasure"
+	open last gui to player
+```
+
+In-game, we can view the result:
+
+<img width="668" height="278" alt="image" src="https://github.com/user-attachments/assets/5b2dc4f2-8032-43a3-9478-68d22909d75a" />
+
+## Layout Expression
+
+The layout of a GUI can also be obtained or change using the `gui layout` expression:
+```applescript
+[gui] (layout|shape)[s] of %guis%
+%guis%'[s] [gui] (layout|shape)[s]
+```
+
+For example, we could edit the GUI to invert the shape when the treasure is clicked:
+```applescript
+create a gui with virtual chest inventory with 3 rows named "Layout GUI" and layout "xxxxxxxxx", "x-------x", and "xxxxxxxxx":
+	make gui slot "x" with gold ingot named "<gold>Treasure":
+		set the gui's layout to "---------", "-xxxxxxx-", and "---------"
+	open last gui to player
+```
 
 # Lock Status (Stealable Items)
 
