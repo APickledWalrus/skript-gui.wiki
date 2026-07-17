@@ -31,7 +31,7 @@ create [a] [new] gui [[with id[entifier]] %-string%] with [a] %inventory% [(and|
 While there are a few different GUI properties available to specify in this syntax, we are only focusing on one for now: the inventory the GUI will use.
 
 > [!TIP]
-> Curious about the other GUI properties? [Click here]() to read more about them!
+> Curious about the other GUI properties? [Click here](https://github.com/APickledWalrus/skript-gui/wiki/GUI-Properties) to read more about them!
 
 Now, we can combine this syntax with the `virtual inventory` expression from above to create a GUI:
 ```applescript
