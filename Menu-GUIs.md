@@ -4,7 +4,8 @@
 > That is, you must add `using menu guis` to the top of your script.
 
 > [!IMPORTANT]
-> Menu GUIs are available on Minecraft 1.21.1 and newer.
+> Menu GUIs are available on Minecraft 1.21.1 and newer. \
+> It is also not currently possible to change their name or size.
 
 Menu GUIs, unlike normal GUIs, make use of *real* inventories.
 That means crafting tables can craft, furnaces can smelt, and anvils can rename.
