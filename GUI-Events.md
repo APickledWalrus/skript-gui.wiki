@@ -45,5 +45,24 @@ https://github.com/user-attachments/assets/3dd27944-432f-4021-99b2-5df500f6940f
 
 # GUI Slot Change
 
-> [!CAUTION]
-> Coming Soon
+The `slot change` section can be used for listening to any kind of change in a slot, not just a click.
+For example, when a player drags items (to spread them across multiple slots), an inventory click is normally only triggered for the slot where the drag started.
+However, the `slot change` section will be triggered once for every changed slot.
+
+We could use this to create a command that detects when certain shapes are made in a GUI by the player dragging an item out.
+The example below replaces the dragged items with diamonds if the player makes a specific smile-like shape:
+```applescript
+command /transmutationgui:
+	trigger:
+		clear {-%player%::changing::*}
+		create a gui with a virtual dispenser inventory named "Transmutation Table" with stealable items:
+			run when slots (integers from 0 to 8) changes:
+				add gui slot to {-%player%::changing::*}
+				if {-%player%::changing::*} is 3, 5, 6, 7, and 8:
+					wait 1 tick
+					set slots 3, 5, 6, 7, and 8 of the gui to a diamond
+				wait 1 tick
+				remove gui slot from {-%player%::changing::*}
+		show the last gui to the player
+```
+https://github.com/user-attachments/assets/6f96218b-61a3-442c-b5e3-c29b205efdb2
